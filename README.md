@@ -13,4 +13,3 @@ Every command is explicitly isolated with a /pentester- prefix to guarantee zero
 /pentester-decode [base64_string] Quickly translates obfuscated Base64 strings back into plaintext for safe analysis.
 
 /pentester-shodan [IP_address] Runs a localized asset triage to check external targets for dangerous open ports.
-
