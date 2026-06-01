@@ -1,0 +1,10 @@
+{
+  "type": "module",
+  "name": "slack-bot",
+  "version": "1.0.0",
+  "description": "A Slack bot built with Bolt",
+  "dependencies": {
+    "@slack/bolt": "^4.7.3",
+    "dotenv": "^17.4.2"
+  }
+}
